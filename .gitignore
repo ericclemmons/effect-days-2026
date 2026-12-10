@@ -1,0 +1,14 @@
+node_modules
+dist
+shots
+.cloudflare
+
+# Internal speaker notes stay out of this repo
+NOTES.md
+
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
+shots-*/

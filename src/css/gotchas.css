@@ -1,0 +1,24 @@
+/* Gotchas: the ten-ways table and the error-contracts response panel. */
+
+.gap-goal { margin: 22px 0 0; font: 400 15px/1.55 var(--mono); color: #dfe6f8; white-space: pre; }
+.gap-goal code { font-size: 1em; background: none; padding: 0; color: inherit; }
+.gap-ways { position: relative; margin-top: 30px; }
+.gap-view .gap-way { font-size: 13px; }
+.gap-head { position: absolute; right: 0; bottom: calc(100% + 4px); display: flex; gap: 8px; padding: 0 16px; visibility: hidden; }
+.gap-view.is-picked .gap-head { visibility: visible; }
+.gap-head .gap-cell { font: 600 10px/1 var(--mono); letter-spacing: 0.04em; text-transform: uppercase; color: var(--soft); }
+.gap-checks { position: absolute; top: 50%; right: 16px; transform: translateY(-50%); display: flex; gap: 8px; opacity: 0; transition: opacity 260ms ease; }
+.gap-view.is-picked .gap-checks { opacity: 1; }
+.gap-cell { width: 72px; text-align: center; white-space: nowrap; }
+.gap-cell.gap-type { width: 196px; text-align: left; }
+.gap-checks .gap-cell { font: 700 16px/1 var(--mono); }
+.gap-checks .gap-cell.gap-type { font: 600 12.5px/1 var(--mono); }
+.gap-checks .gap-cell.is-yes { color: var(--green); }
+.gap-checks .gap-cell.is-no { color: #ff9aa8; }
+.gap-view.is-picked .gap-way.is-wrong { border-color: rgba(255, 107, 129, 0.45); }
+
+.http-response { margin-top: 18px; padding: 12px 16px; border-radius: 10px; border: 1px solid var(--line); background: rgba(6, 8, 15, 0.92); font: 400 14px/1.55 var(--mono); color: #dfe6f8; white-space: pre; overflow: hidden; }
+.http-request { margin-bottom: 4px; font: 600 11px/1.6 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--soft); }
+.http-status { font-weight: 700; }
+.http-status.is-fail { color: var(--red); }
+.http-status.is-ok { color: var(--green); }

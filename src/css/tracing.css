@@ -1,0 +1,14 @@
+/* tracing-just-works: Before (hand-wrapped spans, a gap) and After (Effect.fn) share one place, so nothing moves between builds. */
+.trace-swap { display: grid; align-self: end; }
+.trace-swap > * { grid-area: 1 / 1; }
+.trace-swap > .is-off { visibility: hidden; }
+.trace-swap.is-chart { grid-column: 1 / -1; width: min(100%, 1080px); justify-self: center; }
+.trace-swap.is-chart .trace-figure { width: 100%; }
+.trace-swap .proof-points { align-self: end; }
+.trace-code { align-self: end; padding: 10px 16px; border-radius: 12px; border: 1px solid var(--line); background: rgba(6, 8, 15, 0.9); }
+.trace-code-text { margin: 0; font: 400 14px/1.45 var(--mono); color: #dfe6f8; white-space: pre; overflow: hidden; }
+.tw-hole { opacity: 0; }
+.tw-hole.is-on { opacity: 1; transition: opacity 260ms ease; }
+.tw-hole-box { fill: rgba(255, 200, 87, 0.05); stroke: rgba(255, 200, 87, 0.5); stroke-dasharray: 6 5; }
+.tw-svg .tw-hole-text { font-size: 15px; font-weight: 600; fill: var(--amber); }
+.tw-key.is-hole i { border: 1px dashed rgba(255, 200, 87, 0.7); background: rgba(255, 200, 87, 0.05); }

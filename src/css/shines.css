@@ -1,0 +1,22 @@
+/* Where it shines: compare builds that show Before alone, and the cancellation slide's Before. */
+.compare-panel.is-waiting { visibility: hidden; }
+
+.cx-bar.is-wasted { fill: color-mix(in srgb, var(--amber) 24%, transparent); stroke: color-mix(in srgb, var(--amber) 75%, transparent); }
+.cx-svg .cx-waste-text { font-size: 12.5px; font-weight: 600; fill: var(--amber); }
+.cancel-figure.is-wasted .cx-key i { border: 1px solid color-mix(in srgb, var(--amber) 75%, transparent); background: color-mix(in srgb, var(--amber) 24%, transparent); }
+
+/* one-failure-cancels: Before and After share one code panel and one diagram cell. */
+.cancel-code { --code-size: 14.5px; }
+.cancel-swap { display: grid; }
+.cancel-swap > * { grid-area: 1 / 1; }
+.cancel-swap > .is-off { visibility: hidden; }
+
+/* ✅/❌ marks in place of prose: under the compare panels, and beside step panels. */
+.marks { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; font-size: 21px; line-height: 1.35; color: var(--ink); }
+.marks li { display: grid; grid-template-columns: 1.3em minmax(0, 1fr); gap: 10px; align-items: baseline; }
+.marks .mark { font-weight: 700; }
+.marks .is-yes .mark { color: var(--green); }
+.marks .is-no .mark { color: var(--red); }
+.marks code { font-size: 0.82em; }
+.compare-note .marks { display: flex; flex-wrap: wrap; gap: 6px 28px; font-size: 20px; }
+.cx-svg .cx-lane.is-skipped { fill: var(--faint); }

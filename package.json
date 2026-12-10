@@ -1,0 +1,27 @@
+{
+  "name": "effect-days-2026",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "cf dev",
+    "build": "cf build",
+    "deploy": "cf deploy",
+    "typecheck": "tsc --noEmit",
+    "shots": "node scripts/shots.cjs"
+  },
+  "dependencies": {
+    "animejs": "4.5.0",
+    "prismjs": "^1.30.0",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "2.0.0-rc.5",
+    "@types/prismjs": "^1.26.5",
+    "@types/three": "0.187.0",
+    "cf": "1.0.0-rc.6",
+    "puppeteer-core": "^24.0.0",
+    "typescript": "^5.9.2",
+    "vite": "^7.3.8"
+  }
+}
